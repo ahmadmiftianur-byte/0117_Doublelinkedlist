@@ -17,3 +17,20 @@ private:
     Node *START;
 
 public:
+    DoubleLinkedList()
+    {
+        START = NULL;
+    }
+
+    void addNode()
+    {
+        int nim;
+        cout << "Enter the roll number of the student: ";
+        cin >> nim;
+
+        // step 1: Allocate memory for new node
+        Node *newNode = new Node();
+
+        // step 2: Assign value to the data field
+        newNode->noMhs = nim;
+
